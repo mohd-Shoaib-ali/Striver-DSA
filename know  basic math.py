@@ -42,7 +42,7 @@ while num>0:
 
    dig=num%10
 
-   rev=rev\*10+dig
+   rev=rev*10+dig
 
    num//=10
 
@@ -51,5 +51,26 @@ while num>0:
 print("Pallindrome" if rev==temp else "Not Pallindrome")
 
 
+#4.GCD of Two Numbers
+
+import math
+
+a=int(input("a: "))
+
+b=int(input("b: "))
+
+print(math.gcd(a,b))
+
+#====================
+
+a=int(input("a: "))
+
+b=int(input("b: "))
+
+for i in range(min(a,b),0,-1):
+
+   if a%i==0  and b%i==0:
+
+       print(i)
 
 
