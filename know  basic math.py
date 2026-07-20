@@ -74,3 +74,22 @@ for i in range(min(a,b),0,-1):
        print(i)
 
 
+#5.Armstrong or not
+
+a=int(input("a: "))
+
+temp=a
+
+length=int(len(str(a)))
+
+ans=0
+
+while a>0:
+
+   dig=a%10
+
+   ans+=dig**length
+
+   a//=10
+
+print("Armstrong" if ans==temp else "Not Armstrong")
