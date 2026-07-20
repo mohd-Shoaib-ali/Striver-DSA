@@ -14,7 +14,21 @@ while num>0:
 
 print(count)    
 
+#2.Reverse a number
 
+num=int(input("Input: "))
+
+rev=0
+
+while num>0:
+
+   dig=num%10
+
+   rev=rev*10+dig
+
+   num//=10  
+
+print(rev)
 
 
 
